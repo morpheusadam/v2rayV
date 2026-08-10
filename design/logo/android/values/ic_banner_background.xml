@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The glass card's silver, so the TV banner and the app icon read as the
+         same mark rather than two different ones. -->
+    <color name="ic_banner_background">#E4E9F1</color>
+</resources>
