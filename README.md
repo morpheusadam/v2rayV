@@ -513,3 +513,15 @@ android · tuic client · xray core android · auto connect vpn · bypass censor
 free v2ray config · کلاینت وی‌تو‌ری اندروید · 安卓 v2ray 客户端 · впн клиент андроид</sub>
 
 </div>
+
+<!-- jala:footer:start -->
+---
+
+### Connect & support
+
+- Website: [bineret.com](https://bineret.com)
+- Telegram: [@Bineretweb](https://t.me/Bineretweb)
+- GitHub: [@morpheusadam](https://github.com/morpheusadam)
+
+If this project is useful to you, a star helps other people find it.
+<!-- jala:footer:end -->
