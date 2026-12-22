@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [v2ray-config/apps/v2rayV](https://github.com/morpheusadam/v2ray-config/tree/main/apps/v2rayV). This repo is archived (read-only); releases stay available here.
+
 # v2rayV — the Android V2Ray client that connects itself
 
 v2rayV is a free, open-source V2Ray / Xray VPN client for Android, for people who use public
