@@ -29,7 +29,7 @@ v2rayV 是一个免费开源的安卓 V2Ray / Xray 客户端，做给那些用�
 
 <br><br>
 
-<sub><a href="README.md">English</a> · <a href="README.fa.md">فارسی</a> · <a href="README.ru.md">Русский</a> · <b>中文</b></sub>
+<sub><a href="README.md">فارسی</a> · <a href="README.en.md">English</a> · <a href="README.ru.md">Русский</a> · <b>中文</b></sub>
 
 </div>
 

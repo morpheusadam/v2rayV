@@ -31,7 +31,7 @@ v2rayV — бесплатный V2Ray / Xray клиент с открытым и
 
 <br><br>
 
-<sub><a href="README.md">English</a> · <a href="README.fa.md">فارسی</a> · <b>Русский</b> · <a href="README.zh.md">中文</a></sub>
+<sub><a href="README.md">فارسی</a> · <a href="README.en.md">English</a> · <b>Русский</b> · <a href="README.zh.md">中文</a></sub>
 
 </div>
 
